@@ -58,4 +58,3 @@ restent disponibles.
 
 Outil `tools/build-places.js` du dépôt de l'appli (extraits [Geofabrik](https://download.geofabrik.de/), lecture `.osm.pbf`,
 communes d'après les limites administratives d'OpenStreetMap).
-````
