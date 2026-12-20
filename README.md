@@ -20,7 +20,7 @@ Belgique (BE), Pays-Bas (NL), France métropolitaine (FR), Grande-Bretagne (GB :
 
 - Lieux nommés seulement, d'une catégorie de sortie (une vingtaine : cinéma, théâtre, concert, musée, galerie, zoo, parc
   d'attractions, bar, restaurant, café, glacier, salle, marché, sport, parc, réserve naturelle…).
-- Forêts et bois : seulement ceux qui sont connus (étiquette `wikidata` ou `wikipedia` dans OpenStreetMap).
+- Forêts et bois : seulement ceux qui sont connus (étiquette wikidata dans OpenStreetMap).
 - Chaque lieu est rattaché à sa ville (ou commune) et, s'il y en a une, à une partie de ville (quartier, ancienne commune :
   « Ixelles, Bruxelles », « Camden, London »).
 
